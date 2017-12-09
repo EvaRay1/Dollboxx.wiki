@@ -1,4 +1,5 @@
-****1. Focus on the problem area. ****
+
+**1. Focus On Problem Area**
 Everyone has something about their body that they think looks horrible in a swimsuit. Mostly worry about their big tummy, large thighs, hips. 
 Look for the suits that are available in long length, tankinis and two-piece suits are great for long torsos too.
 
